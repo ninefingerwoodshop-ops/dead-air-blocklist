@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "generated": "2026-12-07",
-  "sha256": "75de826827f373db99f520d77d28682b571b20aacfc2f37c80a2393d66dbe19f",
+  "generated": "2026-12-08",
+  "sha256": "7fb2354334ff88f739c5315ebda131fcc78c682afc43cc738d5ab539f848e409",
   "bytes": 17,
   "block": 0,
   "label": 0,
@@ -10,5 +10,5 @@
   "label_min_reports": 3,
   "block_min_reports": 10,
   "source": "FTC Do Not Call reported calls data",
-  "signature": "SIj0dqBwA7GilIibV2u3TYYlPNukiTeeI92bJQ2AIzve5QRcBGk/KOFe/rfn4ra59ABKVf08HSLikUIymKVWDQ=="
+  "signature": "g1jOde7MJ8K/DSwWuUlXldguZVf8pXIyIVDejyCqXoxOAOZ99i+rjm4qNKWoAMRZRm956d6EAxvkQIvzFsFSDQ=="
 }
